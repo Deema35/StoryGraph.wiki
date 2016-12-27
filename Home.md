@@ -1,4 +1,4 @@
-Eanglish:
+English:
 
 
 *[Ноw to instal?](https://github.com/Deema35/StoryGraph/wiki/How-to-install%3F)
