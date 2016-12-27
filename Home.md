@@ -7,4 +7,4 @@ English:
 
 Русский:
 
-*[Сюжетные предметы](https://github.com/Deema35/StoryGraph/wiki/Сюжетные-предметы.)
+[Сюжетные предметы](https://github.com/Deema35/StoryGraph/wiki/Сюжетные-предметы.)
