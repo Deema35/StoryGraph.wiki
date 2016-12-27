@@ -4,4 +4,4 @@ Eanglish:
 
 Русский:
 
-[Сюжетные предметы](https://github.com/Deema35/StoryGraph/wiki/Story-graph-objects.)
+[Сюжетные предметы](https://github.com/Deema35/StoryGraph/wiki/Сюжетные-предметы.)
